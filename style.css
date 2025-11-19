@@ -1,0 +1,171 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background-color: #e8e9ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.register-box {
+  position: absolute;
+  width: 400px;
+  height: 600px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.register-title {
+  width: 181px;
+  height: 53px;
+  margin-left: 110px;
+  margin-right: 109px;
+  margin-top: 36px;
+  padding-bottom: 69px;
+  position: relative;
+  color: #252eff;
+  font-size: 44px;
+  font-weight: bold;
+}
+
+.register-box input {
+  width: 352px;
+  height: 40px;
+  margin-bottom: 20px;
+  border: 2px solid #6066ff;
+  border-radius: 10px;
+  padding: 0 10px;
+  font-size: 15px;
+  color: rgba(0, 0, 0, 0.8);
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.register-box input:focus {
+  border-color: #252eff;
+}
+
+.name::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.email::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.phone::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.phone::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.password::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.confirm::placeholder {
+  font-family: "Inter", sans-serif;
+  font-size: 15px;
+  color: black;
+  font-weight: normal;
+}
+
+.name {
+  position: absolute;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  padding-top: 69px;
+  margin-top: 158px;
+  margin-bottom: 404px;
+  border-radius: 10px;
+  opacity: 100%;
+}
+
+.email {
+  position: absolute;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  margin-top: 215px;
+  margin-bottom: 347px;
+}
+.phone {
+  position: absolute;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  margin-top: 272px;
+  margin-bottom: 290px;
+}
+.password {
+  position: absolute;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  margin-top: 329px;
+  margin-bottom: 19px;
+}
+.confirm {
+  position: absolute;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  margin-bottom: 176px;
+  margin-top: 386px;
+}
+
+.register-btn {
+  position: relative;
+  width: 352px;
+  height: 38px;
+  padding: 10px;
+  gap: 10px;
+  margin-top: 386px;
+  margin-bottom: 79px;
+  background: #8b54ff;
+  border: none;
+  border-radius: 25px;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.register-btn:hover {
+  background: #7a3ff2;
+}
