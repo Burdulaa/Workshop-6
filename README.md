@@ -28,7 +28,7 @@ The page is fully static and runs entirely in the browser.
 
 ## Tech Stack
 
-- HTML5
+- HTML5  
 - CSS3
 
 ## Getting Started
